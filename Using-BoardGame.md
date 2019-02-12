@@ -15,17 +15,10 @@
 For example, if you are making a board game where two human players are playing - you might want to create your `HumanPlayer` like this:
 
     public class HumanPlayer extends Player {
-        private boolean isTurn;
-
-        @Override
-        public void onTurn() {
-            this.isTurn = true;
-        }
 
         public void deliverHumanInput(Move requestedMove) {
-            if (isTurn) {
+            if (isTurn()) {
                 super.deliverMove(requestedMove);
-                isTurn = false;
             }
         }
 
