@@ -57,7 +57,7 @@ For the Android platform, I recommend you to use the `HandlerThread` and start t
 
 * Start the looper
 
-To execute a task on that thread, just use `handler.post`.
+To execute a task on that thread, just use `handler.post` and `handler.postDelayed`.
 
 ## Dedicated model
 
