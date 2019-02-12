@@ -63,3 +63,11 @@ To execute a task on that thread, just use `handler.post`.
 
 For high performance board games, you may want to use a `HashMap` to store all threads for each type of task.
 
+# Registering your platform provider
+
+You must pass your platform-provider while constructing any `BoardGame` (or its children), so that any `NullPointerException` do not arise whenever a certain task is to be executed off the main thread (or UI thread).
+
+Another option is to set the **default provider** in the `BoardGame` class.
+
+    BoardGame.setDefaultProvider(new YourAppProvider());
+
