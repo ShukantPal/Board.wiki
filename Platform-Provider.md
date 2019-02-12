@@ -47,4 +47,19 @@ If you do not want to make use of multi-threading due to its complexity or any o
         }
     }
 
+## Android platform provider
+
+For the Android platform, I recommend you to use the `HandlerThread` and start them up at construction. In the initial task - 
+
+* Prepare the looper
+
+* Construct a new handler on that thread
+
+* Start the looper
+
+To execute a task on that thread, just use `handler.post`.
+
+## Dedicated model
+
+For high performance board games, you may want to use a `HashMap` to store all threads for each type of task.
 
